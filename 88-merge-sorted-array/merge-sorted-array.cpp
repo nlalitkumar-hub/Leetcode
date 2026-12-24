@@ -29,8 +29,6 @@ public:
         }
 
         //copy nums3 into nums1 cause you cant return nums3 in void function
-        for(int x = 0; x < nums3.size(); x++) {
-            nums1[x] = nums3[x];
-        }
+        nums1 = nums3;
     }
 };
